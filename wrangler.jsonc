@@ -1,0 +1,12 @@
+{
+  "name": "maczones-website",
+  "account_id": "20676aa9df2f25e8f56ff41b6975504d",
+  "compatibility_date": "2026-10-29",
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    { "pattern": "maczones.rollando.dev", "custom_domain": true }
+  ],
+  "workers_dev": false
+}
