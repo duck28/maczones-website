@@ -6,7 +6,7 @@ import {
   SOURCE_URL,
 } from "../config";
 import { useCopy } from "../i18n";
-import { InteractiveStage } from "./InteractiveStage";
+import { MacZonesShowcase } from "./MacZonesShowcase";
 import { MacZonesMark } from "./Logo";
 
 const COPY = {
@@ -76,7 +76,7 @@ export function Hero() {
         </div>
 
         <div id="layouts" className="hero-window-wrap" data-nosnippet>
-          <InteractiveStage />
+          <MacZonesShowcase />
         </div>
       </div>
     </section>
