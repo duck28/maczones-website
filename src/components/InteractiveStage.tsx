@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { LayoutGrid, Maximize2, PanelLeft, PanelRight } from "lucide-react";
-import type { Lang } from "../data/content";
-import { COPY } from "../data/content";
+import { useCopy } from "../i18n";
 
 type OverlayStyle = "systemGlass" | "minimalOutline" | "vividTinted";
 
@@ -75,10 +74,35 @@ const PRESETS: Preset[] = [
   },
 ];
 
+const COPY = {
+  en: {
+    styleLabel: "Overlay Style",
+    accentLabel: "Accent",
+    edgeSnapLabel: "Edge Snap",
+    leftHalf: "Left Half",
+    rightHalf: "Right Half",
+    maximize: "Maximize",
+    hint: "Click any zone or preset above to preview snapping",
+    holdBadge: "⇧ Custom Zones",
+    edgeBadge: "Edge Snap Preview",
+  },
+  de: {
+    styleLabel: "Overlay-Stil",
+    accentLabel: "Akzent",
+    edgeSnapLabel: "Rand-Snap",
+    leftHalf: "Linke Hälfte",
+    rightHalf: "Rechte Hälfte",
+    maximize: "Maximieren",
+    hint: "Klicke oben auf eine Zone oder ein Preset, um das Snapping live zu testen",
+    holdBadge: "⇧ Eigene Zonen",
+    edgeBadge: "Rand-Snap-Vorschau",
+  },
+};
+
 type EdgeSnapMode = null | "left" | "right" | "max";
 
-export function InteractiveStage({ lang }: { lang: Lang }) {
-  const t = COPY[lang].stage;
+export function InteractiveStage() {
+  const t = useCopy(COPY);
   const [presetIdx, setPresetIdx] = useState(0);
   const [activeZoneIdx, setActiveZoneIdx] = useState(1);
   const [style, setStyle] = useState<OverlayStyle>("systemGlass");
@@ -97,18 +121,25 @@ export function InteractiveStage({ lang }: { lang: Lang }) {
         ? { x: 50, y: 0, w: 50, h: 100, label: t.rightHalf }
         : edgeMode === "max"
           ? { x: 0, y: 0, w: 100, h: 100, label: t.maximize }
-          : { x: activeZone.x, y: activeZone.y, w: activeZone.w, h: activeZone.h, label: `Zone ${activeZone.id} · ${activeZone.name}` };
+          : {
+              x: activeZone.x,
+              y: activeZone.y,
+              w: activeZone.w,
+              h: activeZone.h,
+              label: `Zone ${activeZone.id} · ${activeZone.name}`,
+            };
 
   return (
-    <div id="layouts" className="stage-shell">
-      {/* macOS Display Bezel */}
+    <div className="stage-shell">
       <div className="stage-monitor">
-        {/* Authentic macOS Menu Bar */}
         <div className="stage-menubar">
           <div className="stage-menubar-left">
             <span className="stage-apple-dot" aria-hidden="true" />
             <strong>MacZones</strong>
-            <span className="stage-menu-pill" style={{ borderColor: accent.color, color: accent.color }}>
+            <span
+              className="stage-menu-pill mono"
+              style={{ borderColor: accent.color, color: accent.color }}
+            >
               {edgeMode ? t.edgeBadge : t.holdBadge}
             </span>
           </div>
@@ -118,7 +149,9 @@ export function InteractiveStage({ lang }: { lang: Lang }) {
               <button
                 key={p.id}
                 type="button"
-                className={!edgeMode && idx === presetIdx ? "active" : ""}
+                role="tab"
+                aria-selected={!edgeMode && idx === presetIdx}
+                className={!edgeMode && idx === presetIdx ? "active" : undefined}
                 onClick={() => {
                   setEdgeMode(null);
                   setPresetIdx(idx);
@@ -130,13 +163,12 @@ export function InteractiveStage({ lang }: { lang: Lang }) {
             ))}
           </div>
 
-          <div className="stage-menubar-right">
-            <LayoutGrid size={14} />
+          <div className="stage-menubar-right mono">
+            <LayoutGrid size={13} aria-hidden="true" />
             <span>9:41</span>
           </div>
         </div>
 
-        {/* Desktop Wallpaper & Interactive Zones */}
         <div className="stage-desktop">
           <div className="stage-canvas">
             {!edgeMode &&
@@ -179,7 +211,6 @@ export function InteractiveStage({ lang }: { lang: Lang }) {
               />
             )}
 
-            {/* Snapped macOS Window */}
             <div
               className="stage-window"
               style={{
@@ -195,7 +226,7 @@ export function InteractiveStage({ lang }: { lang: Lang }) {
                   <span />
                   <span />
                 </div>
-                <span className="stage-window-title">{windowBox.label}</span>
+                <span className="stage-window-title mono">{windowBox.label}</span>
                 <span className="stage-window-spacer" />
               </div>
               <div className="stage-window-content">
@@ -209,11 +240,10 @@ export function InteractiveStage({ lang }: { lang: Lang }) {
         </div>
       </div>
 
-      {/* HIG Control Strip Below Stage */}
       <div className="stage-controls">
         <div className="stage-control-group">
-          <span className="stage-control-label">{t.styleLabel}</span>
-          <div className="hig-segmented">
+          <span className="stage-control-label mono">{t.styleLabel}</span>
+          <div className="stage-segmented">
             {(
               [
                 ["systemGlass", "System Glass"],
@@ -224,7 +254,7 @@ export function InteractiveStage({ lang }: { lang: Lang }) {
               <button
                 key={id}
                 type="button"
-                className={style === id ? "active" : ""}
+                className={style === id ? "active" : undefined}
                 onClick={() => setStyle(id)}
               >
                 {label}
@@ -234,7 +264,7 @@ export function InteractiveStage({ lang }: { lang: Lang }) {
         </div>
 
         <div className="stage-control-group">
-          <span className="stage-control-label">{t.accentLabel}</span>
+          <span className="stage-control-label mono">{t.accentLabel}</span>
           <div className="accent-swatches">
             {ACCENTS.map((item, idx) => (
               <button
@@ -251,37 +281,37 @@ export function InteractiveStage({ lang }: { lang: Lang }) {
         </div>
 
         <div className="stage-control-group">
-          <span className="stage-control-label">{t.edgeSnapLabel}</span>
-          <div className="hig-segmented">
+          <span className="stage-control-label mono">{t.edgeSnapLabel}</span>
+          <div className="stage-segmented">
             <button
               type="button"
-              className={edgeMode === "left" ? "active" : ""}
+              className={edgeMode === "left" ? "active" : undefined}
               onClick={() => setEdgeMode(edgeMode === "left" ? null : "left")}
             >
-              <PanelLeft size={13} />
+              <PanelLeft size={13} aria-hidden="true" />
               <span>{t.leftHalf}</span>
             </button>
             <button
               type="button"
-              className={edgeMode === "right" ? "active" : ""}
+              className={edgeMode === "right" ? "active" : undefined}
               onClick={() => setEdgeMode(edgeMode === "right" ? null : "right")}
             >
-              <PanelRight size={13} />
+              <PanelRight size={13} aria-hidden="true" />
               <span>{t.rightHalf}</span>
             </button>
             <button
               type="button"
-              className={edgeMode === "max" ? "active" : ""}
+              className={edgeMode === "max" ? "active" : undefined}
               onClick={() => setEdgeMode(edgeMode === "max" ? null : "max")}
             >
-              <Maximize2 size={12} />
+              <Maximize2 size={12} aria-hidden="true" />
               <span>{t.maximize}</span>
             </button>
           </div>
         </div>
       </div>
 
-      <p className="stage-caption">{t.hint}</p>
+      <p className="stage-caption mono">{t.hint}</p>
     </div>
   );
 }

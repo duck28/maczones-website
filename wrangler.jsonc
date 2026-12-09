@@ -1,12 +1,28 @@
 {
+  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "maczones-website",
   "account_id": "20676aa9df2f25e8f56ff41b6975504d",
+  "main": "./worker.ts",
   "compatibility_date": "2026-10-29",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/*",
+      "!/assets/*",
+      "!/fonts/*",
+      "!/favicon*",
+      "!/logo.png",
+      "!/maczones-icon*"
+    ]
   },
-  "routes": [
-    { "pattern": "maczones.rollando.dev", "custom_domain": true }
-  ],
-  "workers_dev": false
+  "routes": [{ "pattern": "maczones.rollando.dev", "custom_domain": true }],
+  "workers_dev": false,
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
 }

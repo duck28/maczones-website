@@ -6,9 +6,127 @@
     <title>MacZones — Native Window Management for Mac</title>
     <meta
       name="description"
-      content="Native macOS window manager combining PowerToys FancyZones custom layouts with Magnet-style edge snapping and global keyboard shortcuts. Free and open source."
+      content="Native macOS window manager combining PowerToys FancyZones custom layouts with Magnet-style edge snapping and global keyboard shortcuts. Free, MIT licensed, zero telemetry."
     />
-    <link rel="icon" type="image/png" href="/maczones-icon.png" />
+    <meta name="author" content="Roland Matuz" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="canonical" href="https://maczones.rollando.dev/" />
+    <link rel="alternate" type="text/markdown" href="https://maczones.rollando.dev/llms.txt" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/space-grotesk-latin-var.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/inter-latin-var.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/jetbrains-mono-latin-var.woff2"
+      crossorigin
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MacZones" />
+    <meta property="og:title" content="MacZones — Native Window Management for Mac" />
+    <meta
+      property="og:description"
+      content="Custom PowerToys FancyZones layouts and Magnet-style edge snapping unified in one native Swift app for macOS."
+    />
+    <meta property="og:url" content="https://maczones.rollando.dev/" />
+    <meta property="og:image" content="https://maczones.rollando.dev/logo.png" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="MacZones — Native Window Management for Mac" />
+    <meta
+      name="twitter:description"
+      content="Free, MIT-licensed native Swift window manager for macOS combining FancyZones custom layouts with Magnet-style edge snapping."
+    />
+    <meta name="twitter:image" content="https://maczones.rollando.dev/logo.png" />
+
+    <script>
+      (function () {
+        try {
+          var storedTheme = localStorage.getItem("maczones.theme");
+          var prefersLight =
+            window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+          var theme =
+            storedTheme === "light" || storedTheme === "dark"
+              ? storedTheme
+              : prefersLight
+                ? "light"
+                : "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+          var storedLang = localStorage.getItem("maczones.lang");
+          if (storedLang === "de" || storedLang === "en") {
+            document.documentElement.lang = storedLang;
+          }
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://maczones.rollando.dev/#website",
+            "url": "https://maczones.rollando.dev/",
+            "name": "MacZones",
+            "description": "Free, local-first, open-source native window manager for macOS.",
+            "inLanguage": ["en", "de"],
+            "author": { "@id": "https://rollando.ch/#person" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://maczones.rollando.dev/#app",
+            "name": "MacZones",
+            "alternateName": "MacZones for Mac",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "macOS 14.0+",
+            "softwareVersion": "1.1.0",
+            "license": "https://opensource.org/licenses/MIT",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "downloadUrl": "https://github.com/duck28/maczones-for-mac/releases/download/v1.1.0/MacZones-1.1.0-mac.dmg",
+            "url": "https://maczones.rollando.dev/",
+            "description": "Native Swift, SwiftUI, and AppKit window manager for macOS combining PowerToys FancyZones custom overlays with Magnet-style edge snapping, per-display layouts, and global keyboard shortcuts.",
+            "author": { "@id": "https://rollando.ch/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://rollando.ch/#person",
+            "name": "Roland Matuz",
+            "url": "https://rollando.ch/",
+            "sameAs": [
+              "https://rollando.dev/",
+              "https://rollando.ch/",
+              "https://github.com/duck28"
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
