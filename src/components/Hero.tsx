@@ -1,3 +1,4 @@
+import { HeroField } from "./HeroField";
 import { ArrowRight, Download, Github } from "lucide-react";
 import {
   APP_RELEASE_SERIES,
@@ -36,6 +37,7 @@ export function Hero() {
 
   return (
     <section id="top" className="hero">
+      <HeroField />
       <div className="container">
         <div className="hero-copy">
           <div className="hero-logo-wrap">

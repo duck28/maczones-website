@@ -1,3 +1,4 @@
+import { useSiteMotion } from "./motion";
 import { Changelog } from "./components/Changelog";
 import { Faq } from "./components/Faq";
 import { Features } from "./components/Features";
@@ -12,6 +13,7 @@ import { LanguageProvider, useCopy } from "./i18n";
 import { ThemeProvider } from "./theme";
 
 export function App() {
+  useSiteMotion();
   return (
     <ThemeProvider>
       <LanguageProvider>
