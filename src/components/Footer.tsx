@@ -1,5 +1,6 @@
 import { APP_VERSION, RELEASES_LIST_URL, SOURCE_URL } from "../config";
 import { useCopy } from "../i18n";
+import { openCookieSettings } from "../lib/gtm";
 import { MacZonesMark } from "./Logo";
 
 const COPY = {
@@ -25,8 +26,14 @@ const COPY = {
   },
 };
 
+const LEGAL_FOOTER_COPY = {
+  en: { privacy: "Privacy", cookieSettings: "Cookie Settings" },
+  de: { privacy: "Datenschutz", cookieSettings: "Cookie-Einstellungen" },
+};
+
 export function Footer() {
   const c = useCopy(COPY);
+  const legal = useCopy(LEGAL_FOOTER_COPY);
 
   return (
     <footer className="footer">
@@ -53,7 +60,13 @@ export function Footer() {
           <a href="https://rollando.ch" target="_blank" rel="noopener noreferrer">
             {c.portfolio}
           </a>
-        </nav>
+          <a href="https://rollando.ch/legal/privacy" target="_blank" rel="noopener noreferrer">
+              {legal.privacy}
+            </a>
+            <button type="button" className="footer-link-btn" onClick={openCookieSettings}>
+              {legal.cookieSettings}
+            </button>
+          </nav>
       </div>
     </footer>
   );

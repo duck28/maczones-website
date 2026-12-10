@@ -1,3 +1,4 @@
+import CookieConsent from "./components/CookieConsent";
 import { useSiteMotion } from "./motion";
 import { Changelog } from "./components/Changelog";
 import { Faq } from "./components/Faq";
@@ -30,6 +31,7 @@ export function App() {
             <Support />
           </main>
           <Footer />
+          <CookieConsent />
         </div>
       </LanguageProvider>
     </ThemeProvider>
@@ -67,6 +69,7 @@ function NotFoundBody() {
         </div>
       </main>
       <Footer />
+          <CookieConsent />
     </div>
   );
 }

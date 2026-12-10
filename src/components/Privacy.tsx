@@ -1,5 +1,6 @@
 import { ShieldCheck } from "lucide-react";
 import { useCopy } from "../i18n";
+import { openCookieSettings } from "../lib/gtm";
 
 const COPY = {
   en: {
@@ -56,8 +57,22 @@ const COPY = {
   },
 };
 
+const WEBSITE_ANALYTICS_COPY = {
+  en: {
+    text: "Website analytics (optional): This website uses Google Analytics 4 via Google Tag Manager (GTM-W796X2WD) only if you opt in via the cookie banner. The desktop app itself never tracks you.",
+    settings: "Cookie Settings",
+    policy: "Full Privacy Policy",
+  },
+  de: {
+    text: "Website-Analyse (optional): Diese Website nutzt Google Analytics 4 über Google Tag Manager (GTM-W796X2WD) nur nach Ihrer Einwilligung im Cookie-Banner. Die Desktop-App selbst erfasst keine Daten.",
+    settings: "Cookie-Einstellungen",
+    policy: "Datenschutzerklärung",
+  },
+};
+
 export function Privacy() {
   const c = useCopy(COPY);
+  const wa = useCopy(WEBSITE_ANALYTICS_COPY);
 
   return (
     <section id="privacy" className="section">
@@ -78,6 +93,17 @@ export function Privacy() {
             <div className="trust-note mono">
               <ShieldCheck size={14} strokeWidth={1.7} aria-hidden="true" />
               <span>{c.trustNote}</span>
+            </div>
+            <div className="website-analytics-note">
+              <p style={{ margin: 0 }}>{wa.text}</p>
+              <div className="website-analytics-actions mono">
+                <button type="button" className="text-link footer-link-btn" onClick={openCookieSettings}>
+                  {wa.settings}
+                </button>
+                <a href="https://rollando.ch/legal/privacy" target="_blank" rel="noopener noreferrer" className="text-link">
+                  {wa.policy}
+                </a>
+              </div>
             </div>
           </div>
 
