@@ -9,6 +9,48 @@ export interface ChangelogRelease {
 
 export const RELEASES: ChangelogRelease[] = [
   {
+    version: "1.3.0",
+    date: "2026-12-16",
+    summary: {
+      en: "MacZones is now Zonesmith",
+      de: "Aus MacZones wird Zonesmith",
+    },
+    items: {
+      en: [
+        "New name: MacZones is now called Zonesmith, because the old name was already used by another developer's earlier project. The website moved to zonesmith.rollando.dev.",
+        "Your layouts, display assignments and settings carry over automatically the first time you open Zonesmith.",
+        "MacZones 1.2.0 with update checks turned on is notified of this release automatically.",
+      ],
+      de: [
+        "Neuer Name: MacZones heisst jetzt Zonesmith, weil der alte Name bereits von einem früheren Projekt eines anderen Entwicklers verwendet wird. Die Website ist nach zonesmith.rollando.dev umgezogen.",
+        "Deine Layouts, Display-Zuordnungen und Einstellungen werden beim ersten Start von Zonesmith automatisch übernommen.",
+        "MacZones 1.2.0 mit aktivierter Update-Prüfung wird automatisch über diese Version informiert.",
+      ],
+    },
+  },
+  {
+    version: "1.2.0",
+    date: "2026-12-12",
+    summary: {
+      en: "Overlay Styles on Screen & App-Wide Theming",
+      de: "Overlay-Stile auf dem Bildschirm & durchgängiges Theming",
+    },
+    items: {
+      en: [
+        "The live drag-to-snap overlay now uses your chosen style (System Glass, Minimal Outline or Vivid Tinted), highlight accent, corner radius, zone labels and animation setting.",
+        "The chosen style also themes the Layout Editor, onboarding and menu bar windows, and buttons and selections use your highlight accent.",
+        "Instant preview: changing the style or accent briefly shows the real overlay on screen, plus a Preview on Screen button in Settings.",
+        "Edge-snap previews and multi-zone span outlines now match the selected style and accent.",
+      ],
+      de: [
+        "Das Live-Overlay beim Ziehen verwendet jetzt den gewählten Stil (System Glass, Minimal Outline oder Vivid Tinted), Akzentfarbe, Eckenradius, Zonen-Beschriftungen und Animationseinstellung.",
+        "Der gewählte Stil gestaltet auch Layout-Editor, Onboarding und Menüleisten-Fenster; Schaltflächen und Auswahlen nutzen deine Akzentfarbe.",
+        "Sofort-Vorschau: Beim Ändern von Stil oder Akzent erscheint kurz das echte Overlay auf dem Bildschirm, dazu eine Schaltfläche «Auf Bildschirm anzeigen» in den Einstellungen.",
+        "Rand-Snapping-Vorschauen und Umrisse beim Spannen über mehrere Zonen passen jetzt zu Stil und Akzent.",
+      ],
+    },
+  },
+  {
     version: "1.1.0",
     date: "2026-12-08",
     summary: {

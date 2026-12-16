@@ -1,7 +1,7 @@
 import type { Lang } from "./i18n";
 
-export const APP_VERSION = "1.1.0";
-export const APP_RELEASE_SERIES = "1.1";
+export const APP_VERSION = "1.3.0";
+export const APP_RELEASE_SERIES = "1.3";
 export const SITE_URL = "https://zonesmith.rollando.dev";
 export const SUPPORT_URL = "https://buymeacoffee.com/rollando";
 
