@@ -1,8 +1,8 @@
 /* ==========================================================================
-   MacZones — Swiss Achromatic Corporate Identity + Interactive Showcase
+   Zonesmith — Swiss Achromatic Corporate Identity + Interactive Showcase
    ========================================================================== */
 
-@import "./components/maczones-preview.css";
+@import "./components/zonesmith-preview.css";
 
 @font-face {
   font-family: "Space Grotesk";

@@ -15,7 +15,7 @@ await fs.writeFile(path.join(distDir, "index.html"), homeHtml, "utf8");
 console.log("Prerendered / -> dist/index.html");
 
 const notFoundHtml = rawTemplate
-  .replace(/<title>[\s\S]*?<\/title>/, "<title>404 — Page Not Found | MacZones</title>")
+  .replace(/<title>[\s\S]*?<\/title>/, "<title>404 — Page Not Found | Zonesmith</title>")
   .replace('<div id="root"></div>', `<div id="root">${renderNotFound()}</div>`);
 await fs.writeFile(path.join(distDir, "404.html"), notFoundHtml, "utf8");
 console.log("Prerendered 404 -> dist/404.html");

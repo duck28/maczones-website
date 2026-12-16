@@ -1,7 +1,7 @@
 import { Coffee, Download } from "lucide-react";
 import { DOWNLOAD_URL, SUPPORT_URL } from "../config";
 import { useCopy } from "../i18n";
-import { MacZonesMark } from "./Logo";
+import { ZonesmithMark } from "./Logo";
 import { LanguageToggle } from "./LanguageToggle";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -14,7 +14,7 @@ const COPY = {
     changelog: "Changelog",
     faq: "FAQ",
     download: "Download",
-    support: "Support MacZones",
+    support: "Support Zonesmith",
   },
   de: {
     features: "Funktionen",
@@ -24,7 +24,7 @@ const COPY = {
     changelog: "Changelog",
     faq: "FAQ",
     download: "Download",
-    support: "MacZones unterstützen",
+    support: "Zonesmith unterstützen",
   },
 };
 
@@ -35,8 +35,8 @@ export function Nav() {
     <header className="nav-wrap">
       <div className="nav-inner">
         <a href="#top" className="nav-brand">
-          <MacZonesMark size={24} />
-          <span>MacZones</span>
+          <ZonesmithMark size={24} />
+          <span>Zonesmith</span>
         </a>
 
         <nav className="nav-links" aria-label="Primary">

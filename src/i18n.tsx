@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from "
 
 export type Lang = "en" | "de";
 
-const STORAGE_KEY = "maczones.lang";
+const STORAGE_KEY = "zonesmith.lang";
 
 function detectInitialLang(): Lang {
   if (typeof window === "undefined") return "en";

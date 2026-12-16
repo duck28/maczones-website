@@ -1,12 +1,12 @@
-/* Scoped styles for the interactive MacZones desktop showcase preview */
-.maczones-preview {
+/* Scoped styles for the interactive Zonesmith desktop showcase preview */
+.zonesmith-preview {
   width: 100%;
   max-width: 1040px;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
   user-select: none;
 }
 
-.maczones-preview .mz-screen {
+.zonesmith-preview .mz-screen {
   position: relative;
   border-radius: 16px;
   overflow: hidden;
@@ -20,7 +20,7 @@
     inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
-.maczones-preview .mz-menubar {
+.zonesmith-preview .mz-menubar {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -33,14 +33,14 @@
   color: rgba(255, 255, 255, 0.82);
 }
 
-.maczones-preview .mz-menubar-left,
-.maczones-preview .mz-menubar-right {
+.zonesmith-preview .mz-menubar-left,
+.zonesmith-preview .mz-menubar-right {
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
-.maczones-preview .mz-brand {
+.zonesmith-preview .mz-brand {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -48,7 +48,7 @@
   color: #ffffff;
 }
 
-.maczones-preview .mz-badge {
+.zonesmith-preview .mz-badge {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -62,7 +62,7 @@
   letter-spacing: 0.02em;
 }
 
-.maczones-preview .mz-presets {
+.zonesmith-preview .mz-presets {
   display: flex;
   align-items: center;
   gap: 4px;
@@ -72,7 +72,7 @@
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.maczones-preview .mz-presets button {
+.zonesmith-preview .mz-presets button {
   border: 0;
   background: transparent;
   color: rgba(255, 255, 255, 0.68);
@@ -85,25 +85,25 @@
   transition: background 0.15s ease, color 0.15s ease;
 }
 
-.maczones-preview .mz-presets button.active {
+.zonesmith-preview .mz-presets button.active {
   background: rgba(86, 204, 255, 0.24);
   color: #ffffff;
 }
 
-.maczones-preview .mz-desktop {
+.zonesmith-preview .mz-desktop {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9.4;
   padding: 12px;
 }
 
-.maczones-preview .mz-canvas {
+.zonesmith-preview .mz-canvas {
   position: relative;
   width: 100%;
   height: 100%;
 }
 
-.maczones-preview .mz-zone {
+.zonesmith-preview .mz-zone {
   position: absolute;
   border-radius: 12px;
   background: rgba(7, 13, 28, 0.42);
@@ -120,18 +120,18 @@
     box-shadow 0.2s ease;
 }
 
-.maczones-preview .mz-zone:hover {
+.zonesmith-preview .mz-zone:hover {
   border-color: rgba(120, 214, 255, 0.65);
   background: rgba(44, 130, 255, 0.16);
 }
 
-.maczones-preview .mz-zone.active {
+.zonesmith-preview .mz-zone.active {
   background: rgba(56, 178, 255, 0.22);
   border: 2px solid #56ccff;
   box-shadow: 0 0 24px rgba(56, 178, 255, 0.28);
 }
 
-.maczones-preview .mz-zone-num {
+.zonesmith-preview .mz-zone-num {
   width: 28px;
   height: 28px;
   border-radius: 8px;
@@ -143,17 +143,17 @@
   background: rgba(0, 0, 0, 0.42);
 }
 
-.maczones-preview .mz-zone.active .mz-zone-num {
+.zonesmith-preview .mz-zone.active .mz-zone-num {
   background: #2fa8ff;
 }
 
-.maczones-preview .mz-zone-name {
+.zonesmith-preview .mz-zone-name {
   font-size: 10px;
   font-weight: 500;
   color: rgba(255, 255, 255, 0.8);
 }
 
-.maczones-preview .mz-snapped-window {
+.zonesmith-preview .mz-snapped-window {
   position: absolute;
   border-radius: 11px;
   background: rgba(18, 26, 46, 0.88);
@@ -171,7 +171,7 @@
     height 0.42s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.maczones-preview .mz-win-bar {
+.zonesmith-preview .mz-win-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -181,29 +181,29 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.maczones-preview .mz-dots {
+.zonesmith-preview .mz-dots {
   display: flex;
   gap: 5px;
   flex-shrink: 0;
 }
 
-.maczones-preview .mz-dots span {
+.zonesmith-preview .mz-dots span {
   width: 7px;
   height: 7px;
   border-radius: 50%;
 }
 
-.maczones-preview .mz-dots span:nth-child(1) {
+.zonesmith-preview .mz-dots span:nth-child(1) {
   background: #ff5f57;
 }
-.maczones-preview .mz-dots span:nth-child(2) {
+.zonesmith-preview .mz-dots span:nth-child(2) {
   background: #febc2e;
 }
-.maczones-preview .mz-dots span:nth-child(3) {
+.zonesmith-preview .mz-dots span:nth-child(3) {
   background: #28c840;
 }
 
-.maczones-preview .mz-win-title {
+.zonesmith-preview .mz-win-title {
   font-size: 10px;
   font-weight: 600;
   color: rgba(255, 255, 255, 0.78);
@@ -213,7 +213,7 @@
   white-space: nowrap;
 }
 
-.maczones-preview .mz-win-body {
+.zonesmith-preview .mz-win-body {
   flex: 1;
   padding: 12px;
   display: flex;
@@ -221,26 +221,26 @@
   gap: 7px;
 }
 
-.maczones-preview .mz-skeleton {
+.zonesmith-preview .mz-skeleton {
   height: 7px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.12);
 }
 
-.maczones-preview .mz-skeleton.accent {
+.zonesmith-preview .mz-skeleton.accent {
   width: 48%;
   background: rgba(86, 204, 255, 0.45);
 }
 
-.maczones-preview .mz-skeleton.wide {
+.zonesmith-preview .mz-skeleton.wide {
   width: 84%;
 }
 
-.maczones-preview .mz-skeleton.mid {
+.zonesmith-preview .mz-skeleton.mid {
   width: 66%;
 }
 
-.maczones-preview .mz-footer {
+.zonesmith-preview .mz-footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -252,14 +252,14 @@
   color: rgba(255, 255, 255, 0.68);
 }
 
-.maczones-preview .mz-keys {
+.zonesmith-preview .mz-keys {
   display: flex;
   align-items: center;
   gap: 6px;
   flex-shrink: 0;
 }
 
-.maczones-preview .mz-kbd {
+.zonesmith-preview .mz-kbd {
   padding: 2px 6px;
   border-radius: 5px;
   background: rgba(255, 255, 255, 0.1);
@@ -271,35 +271,35 @@
 }
 
 @media (max-width: 640px) {
-  .maczones-preview .mz-menubar {
+  .zonesmith-preview .mz-menubar {
     flex-wrap: wrap;
     padding: 8px 10px;
     gap: 8px;
   }
 
-  .maczones-preview .mz-presets {
+  .zonesmith-preview .mz-presets {
     width: 100%;
     justify-content: space-between;
   }
 
-  .maczones-preview .mz-presets button {
+  .zonesmith-preview .mz-presets button {
     flex: 1;
     padding: 4px 6px;
     font-size: 10px;
     text-align: center;
   }
 
-  .maczones-preview .mz-desktop {
+  .zonesmith-preview .mz-desktop {
     aspect-ratio: 16 / 10.8;
     padding: 8px;
   }
 
-  .maczones-preview .mz-win-body {
+  .zonesmith-preview .mz-win-body {
     padding: 8px 10px;
     gap: 5px;
   }
 
-  .maczones-preview .mz-footer {
+  .zonesmith-preview .mz-footer {
     flex-wrap: wrap;
     padding: 8px 10px;
     gap: 6px;

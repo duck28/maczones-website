@@ -16,6 +16,6 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://maczones.rollando.dev/sitemap.xml
-# LLM summary: https://maczones.rollando.dev/llms.txt
-# Full reference: https://maczones.rollando.dev/llms-full.txt
+Sitemap: https://zonesmith.rollando.dev/sitemap.xml
+# LLM summary: https://zonesmith.rollando.dev/llms.txt
+# Full reference: https://zonesmith.rollando.dev/llms-full.txt

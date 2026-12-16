@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <!-- MacZones Swiss mark: sharp 3-zone grid inside a black square frame. -->
+  <!-- Zonesmith Swiss mark: sharp 3-zone grid inside a black square frame. -->
   <rect width="1024" height="1024" fill="#000000" />
   <rect x="96" y="96" width="832" height="832" fill="none" stroke="#2e2e2e" stroke-width="16" />
   <rect x="192" y="192" width="336" height="640" fill="none" stroke="#8a8a8a" stroke-width="32" />

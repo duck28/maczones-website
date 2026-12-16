@@ -12,9 +12,9 @@ export function renderNotFound(): string {
 }
 
 export function generateMarkdown() {
-  const llmsTxt = `# MacZones
+  const llmsTxt = `# Zonesmith
 
-> MacZones (${APP_VERSION}) is a free, open-source native macOS window manager combining PowerToys FancyZones custom layouts with Magnet-style edge snapping and global keyboard shortcuts under the MIT license.
+> Zonesmith (${APP_VERSION}) is a free, open-source native macOS window manager combining PowerToys FancyZones custom layouts with Magnet-style edge snapping and global keyboard shortcuts under the MIT license.
 
 - Author: [Roland Matuz](https://rollando.ch/) · [Apps](https://rollando.dev/)
 - Canonical URL: ${SITE_URL}/
@@ -30,7 +30,7 @@ export function generateMarkdown() {
       `### v${rel.version} (${rel.date}) — ${rel.summary.en}\n\n${rel.items.en.map((i) => `- ${i}`).join("\n")}`,
   ).join("\n\n");
 
-  const indexMd = `# MacZones ${APP_VERSION}
+  const indexMd = `# Zonesmith ${APP_VERSION}
 
 **Native window management for macOS — FancyZones custom layouts + Magnet-style edge snapping.**
 
@@ -38,8 +38,8 @@ Built in Swift, SwiftUI, and AppKit for macOS 14+ (Universal binary for Apple Si
 
 ## Download & Install
 
-- **macOS (14.0 Sonoma+, Universal Apple Silicon & Intel):** [MacZones-${APP_VERSION}-mac.dmg](${DOWNLOAD_URL})
-- **Gatekeeper note (ad-hoc signed release):** Confirm in **System Settings → Privacy & Security → Open Anyway**, or run \`xattr -dr com.apple.quarantine /Applications/MacZones.app\`.
+- **macOS (14.0 Sonoma+, Universal Apple Silicon & Intel):** [Zonesmith-${APP_VERSION}-mac.dmg](${DOWNLOAD_URL})
+- **Gatekeeper note (ad-hoc signed release):** Confirm in **System Settings → Privacy & Security → Open Anyway**, or run \`xattr -dr com.apple.quarantine /Applications/Zonesmith.app\`.
 - **Build from source:** Requires macOS 14+ and Xcode Command Line Tools; run \`./build.sh\`.
 
 ## Core Features

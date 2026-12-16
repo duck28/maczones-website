@@ -6,6 +6,9 @@ interface Env {
   ASSETS: AssetsBinding;
 }
 
+const CANONICAL_HOST = "zonesmith.rollando.dev";
+const LEGACY_HOST = "maczones.rollando.dev";
+
 const ROUTE_TO_MD: Record<string, string> = {
   "/": "/md/index.md",
   "/index": "/md/index.md",
@@ -69,6 +72,12 @@ function withDiscoveryHeaders(response: Response): Response {
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
+
+    // The app was called MacZones; send visitors of the old domain to the new one.
+    if (url.hostname === LEGACY_HOST) {
+      url.hostname = CANONICAL_HOST;
+      return Response.redirect(url.toString(), 301);
+    }
 
     if (request.method === "GET" || request.method === "HEAD") {
       const normalized = url.pathname === "/" ? "/" : url.pathname.replace(/\/+$/, "");

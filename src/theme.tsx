@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from "
 
 export type Theme = "dark" | "light";
 
-const STORAGE_KEY = "maczones.theme";
+const STORAGE_KEY = "zonesmith.theme";
 
 function readInitialTheme(): Theme {
   if (typeof document === "undefined") return "dark";

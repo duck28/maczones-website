@@ -7,12 +7,12 @@ import {
   SOURCE_URL,
 } from "../config";
 import { useCopy } from "../i18n";
-import { MacZonesShowcase } from "./MacZonesShowcase";
-import { MacZonesMark } from "./Logo";
+import { ZonesmithShowcase } from "./ZonesmithShowcase";
+import { ZonesmithMark } from "./Logo";
 
 const COPY = {
   en: {
-    pill: `NEW · MacZones ${APP_RELEASE_SERIES} for macOS`,
+    pill: `NEW · Zonesmith ${APP_RELEASE_SERIES} for macOS`,
     titleTop: "Window management,",
     titleBottom: "the Mac way.",
     sub: "Custom PowerToys FancyZones layouts and Magnet-style edge snapping unified in one native Swift app. Fast, quiet, and built strictly for macOS.",
@@ -21,7 +21,7 @@ const COPY = {
     installAnchor: "Install & Gatekeeper notes",
   },
   de: {
-    pill: `NEU · MacZones ${APP_RELEASE_SERIES} für macOS`,
+    pill: `NEU · Zonesmith ${APP_RELEASE_SERIES} für macOS`,
     titleTop: "Fensterverwaltung,",
     titleBottom: "gemacht für den Mac.",
     sub: "Benutzerdefinierte PowerToys-FancyZones-Layouts und Magnet-Rand-Snapping vereint in einer nativen Swift-App. Schnell, ruhig und kompromisslos für macOS gebaut.",
@@ -41,7 +41,7 @@ export function Hero() {
       <div className="container">
         <div className="hero-copy">
           <div className="hero-logo-wrap">
-            <MacZonesMark size={52} />
+            <ZonesmithMark size={52} />
           </div>
 
           <a href="#changelog" className="release-pill">
@@ -78,7 +78,7 @@ export function Hero() {
         </div>
 
         <div id="layouts" className="hero-window-wrap" data-nosnippet>
-          <MacZonesShowcase />
+          <ZonesmithShowcase />
         </div>
       </div>
     </section>

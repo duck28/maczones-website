@@ -18,13 +18,13 @@ export const RELEASES: ChangelogRelease[] = [
     items: {
       en: [
         "First-Launch Onboarding Assistant: 4-step native macOS assistant guiding Accessibility setup with live status detection, starter layout & overlay style selection, Launch at Login, and auto-updates.",
-        "Automatic Update Checker: periodically checks GitHub Releases (duck28/maczones-for-mac) when enabled, with one-click download and release notes banners in Settings and the menu bar.",
+        "Automatic Update Checker: periodically checks GitHub Releases (duck28/zonesmith-for-mac) when enabled, with one-click download and release notes banners in Settings and the menu bar.",
         "Three native overlay styles: System Glass (NSVisualEffectView vibrancy), Minimal Outline, and Vivid Tinted, with a live preview card in Settings.",
         "Custom highlight accent colors, corner radius (6–24 pt), separate zone number/label toggles, Reduce Motion–aware animations, and grouped macOS Form settings.",
       ],
       de: [
         "Onboarding-Assistent beim ersten Start: 4-Schritte-Assistent für Bedienungshilfen-Erkennung, Layout- & Overlay-Auswahl, Autostart und automatische Updates.",
-        "Automatische Update-Prüfung: prüft auf Wunsch regelmässig GitHub Releases (duck28/maczones-for-mac) mit direktem Download und Release-Notes-Banner.",
+        "Automatische Update-Prüfung: prüft auf Wunsch regelmässig GitHub Releases (duck28/zonesmith-for-mac) mit direktem Download und Release-Notes-Banner.",
         "Drei native Overlay-Stile: System Glass (NSVisualEffectView-Vibrancy), Minimal Outline und Vivid Tinted inklusive Live-Vorschau in den Einstellungen.",
         "Eigene Akzentfarben, Eckenradius (6–24 pt), separate Zonen-Nummern/Labels, Unterstützung für „Bewegung reduzieren“ sowie gruppierte macOS-Einstellungen.",
       ],

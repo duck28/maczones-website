@@ -8,7 +8,7 @@ const COPY = {
     eyebrow: "Architecture & Privacy",
     heading: "Built strictly for macOS.",
     headingMuted: "Zero telemetry, 100% local.",
-    lead: "MacZones is written directly in Swift, SwiftUI, and AppKit — interacting with Apple's Accessibility API on-device with no background cloud services, accounts, or analytics.",
+    lead: "Zonesmith is written directly in Swift, SwiftUI, and AppKit — interacting with Apple's Accessibility API on-device with no background cloud services, accounts, or analytics.",
     trustNote: "MIT Open Source · Native Swift, SwiftUI & AppKit",
     points: [
       {
@@ -25,7 +25,7 @@ const COPY = {
       },
       {
         label: "Optional GitHub update checks",
-        detail: "When enabled, checks public GitHub Releases on duck28/maczones-for-mac with zero tracking metadata.",
+        detail: "When enabled, checks public GitHub Releases on duck28/zonesmith-for-mac with zero tracking metadata.",
       },
     ],
   },
@@ -34,7 +34,7 @@ const COPY = {
     eyebrow: "Architektur & Datenschutz",
     heading: "Kompromisslos für macOS.",
     headingMuted: "Ohne Telemetrie, rein lokal.",
-    lead: "MacZones ist nativ in Swift, SwiftUI und AppKit entwickelt — und nutzt Apples Accessibility-API ausschliesslich lokal auf deinem Mac ohne Konten oder Analytics.",
+    lead: "Zonesmith ist nativ in Swift, SwiftUI und AppKit entwickelt — und nutzt Apples Accessibility-API ausschliesslich lokal auf deinem Mac ohne Konten oder Analytics.",
     trustNote: "MIT Open Source · Natives Swift, SwiftUI & AppKit",
     points: [
       {
@@ -51,7 +51,7 @@ const COPY = {
       },
       {
         label: "Optionale GitHub-Update-Prüfung",
-        detail: "Prüft auf Wunsch öffentliche GitHub Releases unter duck28/maczones-for-mac — ohne Tracking-Daten.",
+        detail: "Prüft auf Wunsch öffentliche GitHub Releases unter duck28/zonesmith-for-mac — ohne Tracking-Daten.",
       },
     ],
   },

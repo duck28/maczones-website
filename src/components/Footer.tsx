@@ -1,14 +1,14 @@
 import { APP_VERSION, RELEASES_LIST_URL, SOURCE_URL } from "../config";
 import { useCopy } from "../i18n";
 import { openCookieSettings } from "../lib/gtm";
-import { MacZonesMark } from "./Logo";
+import { ZonesmithMark } from "./Logo";
 
 const COPY = {
   en: {
     license: `© ${new Date().getFullYear()} Roland Matuz · MIT License · v${APP_VERSION}`,
     disclaimer:
-      "macOS and Apple Silicon are trademarks of Apple Inc. PowerToys FancyZones and Magnet are referenced for workflow compatibility. MacZones is an independent open-source project.",
-    repo: "maczones-for-mac",
+      "macOS and Apple Silicon are trademarks of Apple Inc. PowerToys FancyZones and Magnet are referenced for workflow compatibility. Zonesmith is an independent open-source project.",
+    repo: "zonesmith-for-mac",
     releases: "Releases",
     llms: "llms.txt",
     apps: "rollando.dev",
@@ -17,8 +17,8 @@ const COPY = {
   de: {
     license: `© ${new Date().getFullYear()} Roland Matuz · MIT-Lizenz · v${APP_VERSION}`,
     disclaimer:
-      "macOS und Apple Silicon sind Marken von Apple Inc. PowerToys FancyZones und Magnet werden zur Einordnung der Kompatibilität genannt. MacZones ist ein unabhängiges Open-Source-Projekt.",
-    repo: "maczones-for-mac",
+      "macOS und Apple Silicon sind Marken von Apple Inc. PowerToys FancyZones und Magnet werden zur Einordnung der Kompatibilität genannt. Zonesmith ist ein unabhängiges Open-Source-Projekt.",
+    repo: "zonesmith-for-mac",
     releases: "Releases",
     llms: "llms.txt",
     apps: "rollando.dev",
@@ -40,7 +40,7 @@ export function Footer() {
       <div className="container footer-inner">
         <div className="footer-left">
           <div className="footer-brand">
-            <MacZonesMark size={20} />
+            <ZonesmithMark size={20} />
             <span className="mono">{c.license}</span>
           </div>
           <p className="footer-disclaimer">{c.disclaimer}</p>

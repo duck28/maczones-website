@@ -51,20 +51,20 @@ const PRESETS: LayoutPreset[] = [
 
 const COPY = {
   en: {
-    aria: "Interactive MacZones window snapping preview",
+    aria: "Interactive Zonesmith window snapping preview",
     holdHint: "Hold ⇧ to snap to zones · Drag edges for halves",
     activeWindow: "Workspace",
     snappedTo: "Snapped to Zone",
   },
   de: {
-    aria: "Interaktive MacZones Vorschau für Fenster-Zonen",
+    aria: "Interaktive Zonesmith Vorschau für Fenster-Zonen",
     holdHint: "⇧ gedrückt halten für Zonen · Ränder für Hälften",
     activeWindow: "Workspace",
     snappedTo: "Eingerastet in Zone",
   },
 };
 
-export function MacZonesShowcase() {
+export function ZonesmithShowcase() {
   const { lang } = useLanguage();
   const t = COPY[lang] || COPY.en;
   const reducedMotion = usePreviewMotion();
@@ -87,14 +87,14 @@ export function MacZonesShowcase() {
   const gapPx = 5;
 
   return (
-    <div className="maczones-preview" role="img" aria-label={t.aria}>
+    <div className="zonesmith-preview" role="img" aria-label={t.aria}>
       <div className="mz-screen">
         {/* macOS Menu Bar */}
         <div className="mz-menubar">
           <div className="mz-menubar-left">
             <span className="mz-brand">
               <LayoutGrid size={13} />
-              MacZones
+              Zonesmith
             </span>
             <span className="mz-badge">⇧ Drag Overlay</span>
           </div>

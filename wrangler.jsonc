@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "maczones-website",
+  "name": "zonesmith-website",
   "account_id": "20676aa9df2f25e8f56ff41b6975504d",
   "main": "./worker.ts",
   "compatibility_date": "2026-10-29",
@@ -14,10 +14,13 @@
       "!/fonts/*",
       "!/favicon*",
       "!/logo.png",
-      "!/maczones-icon*"
+      "!/zonesmith-icon*"
     ]
   },
-  "routes": [{ "pattern": "maczones.rollando.dev", "custom_domain": true }],
+  "routes": [
+    { "pattern": "zonesmith.rollando.dev", "custom_domain": true },
+    { "pattern": "maczones.rollando.dev", "custom_domain": true }
+  ],
   "workers_dev": false,
   "observability": {
     "enabled": true,

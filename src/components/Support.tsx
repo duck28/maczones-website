@@ -6,13 +6,13 @@ const COPY = {
   en: {
     eyebrow: "Independent & Open Source",
     title: "Built by one developer, free forever.",
-    body: "If MacZones saves you time arranging windows across your Mac and external displays, buying a coffee helps fund ongoing macOS development.",
+    body: "If Zonesmith saves you time arranging windows across your Mac and external displays, buying a coffee helps fund ongoing macOS development.",
     cta: "Buy me a coffee",
   },
   de: {
     eyebrow: "Unabhängig & Open Source",
     title: "Von einem Entwickler gebaut, dauerhaft kostenlos.",
-    body: "Wenn dir MacZones im Alltag beim Anordnen von Fenstern auf dem Mac und externen Monitoren Zeit spart, unterstützt ein Kaffee die Weiterentwicklung.",
+    body: "Wenn dir Zonesmith im Alltag beim Anordnen von Fenstern auf dem Mac und externen Monitoren Zeit spart, unterstützt ein Kaffee die Weiterentwicklung.",
     cta: "Spendiere einen Kaffee",
   },
 };

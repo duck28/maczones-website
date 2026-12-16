@@ -3,17 +3,17 @@ import { Check, Copy, Download, ExternalLink } from "lucide-react";
 import { APP_VERSION, DOWNLOAD_URL, RELEASES_LIST_URL, RELEASE_URL, SOURCE_URL } from "../config";
 import { useCopy } from "../i18n";
 
-const QUARANTINE_CMD = "xattr -dr com.apple.quarantine /Applications/MacZones.app";
+const QUARANTINE_CMD = "xattr -dr com.apple.quarantine /Applications/Zonesmith.app";
 
 const COPY = {
   en: {
     index: "04",
     eyebrow: "Install",
-    heading: `MacZones ${APP_VERSION} for macOS.`,
+    heading: `Zonesmith ${APP_VERSION} for macOS.`,
     headingMuted: "Simple, native setup.",
     macTitle: "macOS Disk Image",
     macReq: "macOS 14.0 Sonoma or later · Universal (Apple Silicon & Intel) · Native Swift / SwiftUI / AppKit",
-    macBtn: `Download MacZones-${APP_VERSION}-mac.dmg`,
+    macBtn: `Download Zonesmith-${APP_VERSION}-mac.dmg`,
     macNote:
       "Ad-hoc signed open-source release (no paid Apple Developer ID): confirm via System Settings → Privacy & Security → Open Anyway, or clear quarantine once in Terminal:",
     setupTitle: "Three-step setup",
@@ -22,12 +22,12 @@ const COPY = {
       {
         num: "01",
         title: "Download the Disk Image",
-        body: "Grab the universal MacZones DMG for Apple Silicon and Intel Macs (macOS 14 or later).",
+        body: "Grab the universal Zonesmith DMG for Apple Silicon and Intel Macs (macOS 14 or later).",
       },
       {
         num: "02",
         title: "Drag to Applications",
-        body: "Open the disk image, drag MacZones into your Applications folder, and launch it.",
+        body: "Open the disk image, drag Zonesmith into your Applications folder, and launch it.",
       },
       {
         num: "03",
@@ -44,11 +44,11 @@ const COPY = {
   de: {
     index: "04",
     eyebrow: "Installation",
-    heading: `MacZones ${APP_VERSION} für macOS.`,
+    heading: `Zonesmith ${APP_VERSION} für macOS.`,
     headingMuted: "Einfache, native Einrichtung.",
     macTitle: "macOS Disk-Image",
     macReq: "macOS 14.0 Sonoma oder neuer · Universal (Apple Silicon & Intel) · Natives Swift / SwiftUI / AppKit",
-    macBtn: `MacZones-${APP_VERSION}-mac.dmg laden`,
+    macBtn: `Zonesmith-${APP_VERSION}-mac.dmg laden`,
     macNote:
       "Ad-hoc signiertes Open-Source-Release (ohne kostenpflichtige Apple Developer ID): über Systemeinstellungen → Datenschutz & Sicherheit → Dennoch öffnen bestätigen oder einmalig im Terminal ausführen:",
     setupTitle: "In drei Schritten startklar",
@@ -57,12 +57,12 @@ const COPY = {
       {
         num: "01",
         title: "Disk-Image laden",
-        body: "Lade die universelle MacZones-DMG für Apple Silicon und Intel Macs (ab macOS 14).",
+        body: "Lade die universelle Zonesmith-DMG für Apple Silicon und Intel Macs (ab macOS 14).",
       },
       {
         num: "02",
         title: "In Programme ziehen",
-        body: "Öffne das Disk-Image, ziehe MacZones in den Programme-Ordner und starte die App.",
+        body: "Öffne das Disk-Image, ziehe Zonesmith in den Programme-Ordner und starte die App.",
       },
       {
         num: "03",

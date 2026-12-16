@@ -9,16 +9,16 @@ const COPY = {
     headingMuted: "Straight answers.",
     items: [
       {
-        q: "Is MacZones really free and open source?",
+        q: "Is Zonesmith really free and open source?",
         a: "Yes. Every feature — edge and corner snapping, FancyZones custom overlays, the visual layout editor, per-display memory, and global shortcuts — is free under the MIT license with zero paid tiers or subscriptions.",
       },
       {
         q: "Why does macOS Gatekeeper show a prompt on first launch?",
-        a: "Release builds are ad-hoc signed without a paid Apple Developer ID or notarization. Open System Settings → Privacy & Security → Open Anyway once, or run xattr -dr com.apple.quarantine /Applications/MacZones.app in Terminal.",
+        a: "Release builds are ad-hoc signed without a paid Apple Developer ID or notarization. Open System Settings → Privacy & Security → Open Anyway once, or run xattr -dr com.apple.quarantine /Applications/Zonesmith.app in Terminal.",
       },
       {
-        q: "Why does MacZones need Accessibility permission?",
-        a: "macOS requires Accessibility access so MacZones can observe window drags and resize or reposition other apps' windows. Everything runs strictly on-device with zero telemetry.",
+        q: "Why does Zonesmith need Accessibility permission?",
+        a: "macOS requires Accessibility access so Zonesmith can observe window drags and resize or reposition other apps' windows. Everything runs strictly on-device with zero telemetry.",
       },
       {
         q: "Can I keep my existing Magnet keyboard shortcuts?",
@@ -26,11 +26,11 @@ const COPY = {
       },
       {
         q: "Does it support multiple displays and ultrawide monitors?",
-        a: "Yes. MacZones assigns and remembers independent layouts for your MacBook screen and each external monitor automatically, and lets you move windows across displays with ⌃⌥⌘←/→.",
+        a: "Yes. Zonesmith assigns and remembers independent layouts for your MacBook screen and each external monitor automatically, and lets you move windows across displays with ⌃⌥⌘←/→.",
       },
       {
         q: "Can I hide the menu bar icon?",
-        a: "Yes. You can hide the menu bar icon in Settings and reopen the Layout Editor and Settings anytime with ⌃⌥⇧E or by launching MacZones from Spotlight.",
+        a: "Yes. You can hide the menu bar icon in Settings and reopen the Layout Editor and Settings anytime with ⌃⌥⇧E or by launching Zonesmith from Spotlight.",
       },
     ],
   },
@@ -41,16 +41,16 @@ const COPY = {
     headingMuted: "Klare Antworten.",
     items: [
       {
-        q: "Ist MacZones wirklich komplett kostenlos und Open Source?",
+        q: "Ist Zonesmith wirklich komplett kostenlos und Open Source?",
         a: "Ja. Jede Funktion — Rand- & Ecken-Snapping, eigene FancyZones-Overlays, der visuelle Layout-Editor, Pro-Display-Speicher und globale Shortcuts — steht unter der MIT-Lizenz ohne Abo oder Paywall bereit.",
       },
       {
         q: "Warum zeigt macOS beim ersten Start einen Gatekeeper-Hinweis?",
-        a: "Die Releases sind ad-hoc signiert (ohne kostenpflichtige Apple Developer ID). Einmalig in Systemeinstellungen → Datenschutz & Sicherheit auf „Dennoch öffnen“ klicken oder im Terminal xattr -dr com.apple.quarantine /Applications/MacZones.app ausführen.",
+        a: "Die Releases sind ad-hoc signiert (ohne kostenpflichtige Apple Developer ID). Einmalig in Systemeinstellungen → Datenschutz & Sicherheit auf „Dennoch öffnen“ klicken oder im Terminal xattr -dr com.apple.quarantine /Applications/Zonesmith.app ausführen.",
       },
       {
-        q: "Warum benötigt MacZones die Berechtigung für Bedienungshilfen?",
-        a: "macOS verlangt diese Freigabe, damit MacZones Fenster-Drags erkennen und Fenster anderer Apps verschieben bzw. skalieren kann. Alles läuft rein lokal auf deinem Mac.",
+        q: "Warum benötigt Zonesmith die Berechtigung für Bedienungshilfen?",
+        a: "macOS verlangt diese Freigabe, damit Zonesmith Fenster-Drags erkennen und Fenster anderer Apps verschieben bzw. skalieren kann. Alles läuft rein lokal auf deinem Mac.",
       },
       {
         q: "Funktionieren meine gewohnten Magnet-Kurzbefehle weiter?",
@@ -58,7 +58,7 @@ const COPY = {
       },
       {
         q: "Werden mehrere Monitore und Ultrawide-Displays unterstützt?",
-        a: "Ja. MacZones speichert für das MacBook-Display und jeden externen Monitor ein eigenes Layout und verschiebt Fenster per ⌃⌥⌘←/→ zwischen Bildschirmen.",
+        a: "Ja. Zonesmith speichert für das MacBook-Display und jeden externen Monitor ein eigenes Layout und verschiebt Fenster per ⌃⌥⌘←/→ zwischen Bildschirmen.",
       },
       {
         q: "Kann ich das Menüleisten-Symbol ausblenden?",

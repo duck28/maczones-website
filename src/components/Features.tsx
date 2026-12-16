@@ -33,7 +33,7 @@ const COPY = {
       {
         Icon: Monitor,
         title: "Per-Display Memory",
-        body: "Assign independent layouts to your MacBook display and external ultrawide monitors. MacZones remembers each screen automatically.",
+        body: "Assign independent layouts to your MacBook display and external ultrawide monitors. Zonesmith remembers each screen automatically.",
       },
       {
         Icon: Sparkles,
@@ -71,7 +71,7 @@ const COPY = {
       {
         Icon: Monitor,
         title: "Pro-Display-Speicher",
-        body: "Weise deinem MacBook-Display und externen Ultrawide-Monitoren unabhängige Layouts zu. MacZones merkt sich jedes Display automatisch.",
+        body: "Weise deinem MacBook-Display und externen Ultrawide-Monitoren unabhängige Layouts zu. Zonesmith merkt sich jedes Display automatisch.",
       },
       {
         Icon: Sparkles,

@@ -42,14 +42,14 @@ const NOT_FOUND_COPY = {
   en: {
     code: "404",
     title: "Page not found.",
-    body: "The requested URL could not be found on maczones.rollando.dev.",
-    back: "Back to MacZones home",
+    body: "The requested URL could not be found on zonesmith.rollando.dev.",
+    back: "Back to Zonesmith home",
   },
   de: {
     code: "404",
     title: "Seite nicht gefunden.",
-    body: "Die angeforderte URL existiert auf maczones.rollando.dev nicht.",
-    back: "Zurück zu MacZones",
+    body: "Die angeforderte URL existiert auf zonesmith.rollando.dev nicht.",
+    back: "Zurück zu Zonesmith",
   },
 };
 
